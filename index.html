@@ -224,13 +224,19 @@ const matches = (p) => { const q = st.q.trim().toLowerCase(); return !q || p.fel
 
 // Karte
 const views = {de: [[47.2, 5.5], [55.2, 13.9]], by: [[47.25, 8.95], [50.6, 13.9]], nd: [[51.25, 3.8], [55.9, 11.8]]};
-const map = L.map('map', {preferCanvas: true});
-map.fitBounds(views.de);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · Daten: StMWi Bayern, © LBEG (bearbeitet)'}).addTo(map);
-document.querySelectorAll('button[data-view]').forEach((b) => b.addEventListener('click', () => map.fitBounds(views[b.dataset.view])));
+// Die Karte darf die Liste nie blockieren: Lädt Leaflet nicht oder scheitert die Karte, bleibt die Tabelle nutzbar.
+let map = null, group = null;
+const mapFail = (msg) => { const m = $('map'); m.textContent = msg; m.style.display = 'flex'; m.style.alignItems = 'center'; m.style.justifyContent = 'center'; m.style.height = '120px'; m.style.color = 'var(--muted)'; };
+try {
+  if (typeof L === 'undefined') throw new Error('Leaflet nicht geladen');
+  map = L.map('map', {preferCanvas: true});
+  map.fitBounds(views.de);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · Daten: StMWi Bayern, © LBEG (bearbeitet)'}).addTo(map);
+  group = L.layerGroup().addTo(map);
+} catch (e) { map = null; mapFail('Die Karte konnte nicht geladen werden (Kartenbibliothek nicht erreichbar). Die Liste unten funktioniert trotzdem.'); }
+document.querySelectorAll('button[data-view]').forEach((b) => b.addEventListener('click', () => { if (map) map.fitBounds(views[b.dataset.view]); }));
 const layerByKey = new Map();
 const key = (p) => p.quelle + ':' + p.nr;
-const group = L.layerGroup().addTo(map);
 const popup = (p) => {
   const d = document.createElement('div');
   const add = (txt, bold) => { if (!txt) return; const e = document.createElement(bold ? 'b' : 'div'); e.textContent = txt; d.append(e); if (bold) d.append(document.createElement('br')); };
@@ -242,6 +248,10 @@ const popup = (p) => {
 };
 const pick = (p) => { st.q = p.feld; $('q').value = p.feld; drawTable(); };
 function drawMap() {
+  if (!map) return;
+  try { drawMapInner(); } catch (e) { console.error(e); }
+}
+function drawMapInner() {
   group.clearLayers(); layerByKey.clear();
   const sel = F.filter((f) => visible(f.properties));
   const order = (f) => (f.properties.art === 'Bewilligung' ? 1 : 0);
@@ -279,7 +289,7 @@ function drawTable() {
     cell(p.nr); cell(p.feld); cell(p.inhaber); cell(p.art, 'art'); cell(p.bodenschatz, '', !showBs()); cell(p.quelle, 'nw'); cell(p.bezirk || '');
     cell(fmtD(p.erteilung), 'nw'); cell(befr(p), 'nw bf'); cell(fmtN(p.flaeche_km2), 'num');
     tr.addEventListener('click', () => {
-      const l = layerByKey.get(key(p)); if (!l) return;
+      const l = layerByKey.get(key(p)); if (!l || !map) return;
       map.fitBounds(l.getBounds(), {maxZoom: 12, padding: [30, 30]}); l.openPopup();
       document.getElementById('map').scrollIntoView({behavior: 'smooth', block: 'center'});
     });
@@ -306,7 +316,7 @@ document.querySelectorAll('th[data-k]').forEach((th) => th.addEventListener('cli
   th.setAttribute('aria-sort', st.dir === 1 ? 'ascending' : 'descending');
   drawTable();
 }));
-drawMap(); drawTable();
+drawTable(); drawMap();
 </script>
 </body>
 </html>
