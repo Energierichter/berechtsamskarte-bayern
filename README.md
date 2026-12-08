@@ -2,7 +2,7 @@
 
 **Stand: Bayern November 2026, Norddeutschland (LBEG) 08.12.2026 – nur für private Zwecke: Keine kommerzielle Nutzung gestattet!**
 
-Interaktive Übersicht der bergrechtlichen Erlaubnisse (Aufsuchung, § 7 BBergG), Bewilligungen (Gewinnung, § 8 BBergG) und des Bergwerkseigentums (§ 9 BBergG) auf Erdwärme in Bayern sowie im Zuständigkeitsgebiet des LBEG (Niedersachsen, Schleswig-Holstein, Hamburg, Bremen, Nordsee). Die Seite enthält eine Karte, in der sich Erlaubnisse, Bewilligungen, Bergwerkseigentum und andere Bodenschätze ein- und ausblenden lassen, sowie eine durchsuchbare Liste aller Felder.
+Interaktive Übersicht der bergrechtlichen Erlaubnisse (Aufsuchung, § 7 BBergG) und Bewilligungen (Gewinnung, § 8 BBergG) auf Erdwärme in Bayern sowie im Zuständigkeitsgebiet des LBEG (Niedersachsen, Schleswig-Holstein, Hamburg, Bremen, Nordsee). Die Seite enthält eine Karte, in der sich Erlaubnisse, Bewilligungen und andere Bodenschätze ein- und ausblenden lassen, sowie eine durchsuchbare Liste aller Felder.
 
 Die Seite besteht aus einer einzigen Datei (`index.html`) mit eingebetteten Daten und wird über GitHub Pages ausgeliefert.
 
@@ -23,8 +23,8 @@ Verwendet wurden die Shapefiles „Erlaubnis_Bestand_erweitert“ und „Bewilli
 
 Copyright: LBEG, Stand: 08.12.2026
 
-Erlaubnisse, Bewilligungen und Bergwerkseigentum © Landesamt für Bergbau, Energie und Geologie, LBEG.
-NIBIS® Kartenserver (2010): Erlaubnisse; Bewilligungen; Bergwerkseigentum. – Landesamt für Bergbau, Energie und Geologie (LBEG), Hannover.
+Erlaubnisse und Bewilligungen © Landesamt für Bergbau, Energie und Geologie, LBEG.
+NIBIS® Kartenserver (2010): Erlaubnisse; Bewilligungen. – Landesamt für Bergbau, Energie und Geologie (LBEG), Hannover.
 
 - NIBIS® Kartenserver des LBEG: https://nibis.lbeg.de/cardomap3/
 - Bergbauberechtigungen beim LBEG: https://www.lbeg.niedersachsen.de/bergbau/bergbauberechtigungen/bergbauberechtigungen-807.html
