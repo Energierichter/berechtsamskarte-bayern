@@ -53,7 +53,16 @@ Quelle: Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt, „Emissions
 - Koordinaten: EUETS.INFO, J. Abrell (https://www.euets.info, https://github.com/jabrell/eutl_scraper); einzelne Adressen eigene Recherche, Lage über OpenStreetMap/Nominatim (© OpenStreetMap-Mitwirkende)
 - Branchengruppen: Abbildung 5 in „Dekarbonisierung von Prozesswärme – Warum Tiefengeothermie jetzt eine realistische Option darstellt“, Rödl & Partner (2026), in Anlehnung an Ifeu/DLR/ZSW (2010)
 
-Dargestellt sind die 170 Anlagen, deren Standort im Umriss des Molassebeckens liegt: 155 in Bayern (einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch) und 15 in Baden-Württemberg. Dazu kommen 5 Randstandorte knapp nördlich der Donau in Ulm und Ehingen (Fernwärme Ulm, Universität Ulm, Sappi Ehingen). Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
+Suchraum ist das Molassebecken (Bayern und Baden-Württemberg) plus 10 km. Dargestellt sind 194 Anlagen: 171 im Becken (156 in Bayern einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch, 15 in Baden-Württemberg) und 23 Randstandorte bis 10 km außerhalb. Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
+
+### Abfallverbrennung (nicht im EU-Emissionshandel)
+
+- CO₂-Werte: Umweltbundesamt, Schadstofffreisetzungs- und -verbringungsregister (PRTR), https://thru.de/downloads/ (CSV-Export 2007–2024, Stand 20.03.2026), einschließlich biogenem Anteil, meist Berichtsjahr 2024
+- Standorte: VDZ, „Anforderungen an eine CO₂-Infrastruktur in Deutschland“, Düsseldorf 2024, Abbildung 2 (https://www.vdz-online.de/co2-infrastruktur)
+- München Nord: PRTR-Wert des Standorts 2024 abzüglich der ETS-Emissionen 2024; Durchsatz laut Abfallbilanz Bayern 2023
+- Ulm-Donautal: kein PRTR-Wert; geschätzt aus dem Durchsatz 2024 (Zweckverband TAD laut EUWID) mit 1 t CO₂ je t Abfall wie in der VDZ-Studie
+
+Sonderabfall (GSB Baar-Ebenhausen) und Altholz (Heizkraftwerk Altenstadt) sind gekennzeichnet. Acht kleine Abfallquellen der VDZ-Abbildung ließen sich keiner Anlage zuordnen und sind als leere Rauten gezeigt.
 
 ### Norddeutschland
 
