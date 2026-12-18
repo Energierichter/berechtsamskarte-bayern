@@ -55,6 +55,13 @@ Quelle: Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt, „Emissions
 
 Suchraum ist das Molassebecken (Bayern und Baden-Württemberg) plus 10 km. Dargestellt sind 194 Anlagen: 171 im Becken (156 in Bayern einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch, 15 in Baden-Württemberg) und 23 Randstandorte bis 10 km außerhalb. Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
 
+### Transmissivität (Gebirgsdurchlässigkeit T/H)
+
+- Linien gleicher Gebirgsdurchlässigkeit T/H (10⁻⁴ bis 10⁻⁷ m/s) und Übergangsbereich zur helvetischen Fazies: HotLime Case Study 1, GeoERA; bayerischer Teil © Bayerisches Landesamt für Umwelt (CC BY 4.0), baden-württembergischer Teil © LGRB (CC BY-NC-ND 4.0). Nur umprojiziert und beschriftet, sonst unverändert.
+- Bohrungen mit T/H-Klasse: Bayerischer Geothermieatlas, Abbildung 14 „Gebirgsdurchlässigkeiten (T/H) des Malm-Aquifers im süddeutschen Molassebecken“ (modifiziert nach Birner et al. 2012); Lage über die Stadtsymbole der Abbildung eingepasst (Abweichung unter 0,5 km).
+
+T/H ist die Transmissivität je Meter Mächtigkeit; die Transmissivität einer Bohrung ergibt sich aus T/H mal der erschlossenen Mächtigkeit.
+
 ### Abfallverbrennung (nicht im EU-Emissionshandel)
 
 - CO₂-Werte: Umweltbundesamt, Schadstofffreisetzungs- und -verbringungsregister (PRTR), https://thru.de/downloads/ (CSV-Export 2007–2024, Stand 20.03.2026), einschließlich biogenem Anteil, meist Berichtsjahr 2024
