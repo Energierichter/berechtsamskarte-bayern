@@ -35,6 +35,16 @@ Datenquelle: Bayerischer Geothermieatlas, Bayerisches Staatsministerium für Wir
 
 Umriss des Molassebeckens (Verbreitung des Malm), Nordrand der Faltenmolasse und Alpenrand sind aus Karte 13 ausgelesen. Die Isothermen an der Malm-Oberkante (30 bis 150 °C, 10-°C-Schritte) sind eine eigene Ableitung aus der Tiefenlage der Malm-Oberkante und den Temperaturkarten je Tiefenstufe; keine amtliche Karte.
 
+### Molassebecken Baden-Württemberg (HotLime)
+
+HotLime Case Study 1 West: Central Molasse Basin Upper Jurassic carbonate footwall geothermal reservoir (Baden-Wurttemberg part), © Regierungspräsidium Freiburg, Abteilung 9 – Landesamt für Geologie, Rohstoffe und Bergbau (LGRB), 2021. Lizenz: CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+- Metadaten: https://metadata.europe-geology.eu/record/basic/60892ecc-19a0-4f1b-97df-74060a010833
+- Projekt GeoERA HotLime, gefördert aus dem Programm Horizont 2020 der Europäischen Union (Finanzhilfevereinbarung Nr. 731166)
+- Donau zur Begrenzung: Natural Earth (https://www.naturalearthdata.com, gemeinfrei)
+
+Verwendet sind das Temperaturraster an der Oberkante des Oberjura (500 m) und die Verbreitungsfläche des Reservoirs. Gezeigt ist nur der Teil südöstlich der Donau, ohne die Randbereiche, in denen die Oberjura-Oberkante höher als 480 m über NHN liegt. Änderungen: umprojiziert (EPSG:3034 nach Web-Mercator, `temp_bw_3857.png`), in 10-°C-Klassen eingefärbt und zugeschnitten; die Werte selbst sind nicht verändert, Isothermen sind wegen der Lizenz (keine Bearbeitungen) nicht abgeleitet. An der Landesgrenze liegen die HotLime-Temperaturen im Mittel rund 10 °C über den aus dem Bayerischen Geothermieatlas abgeleiteten; die Grenze ist auf der Karte als Quellenwechsel markiert.
+
 ### ETS-Anlagen
 
 Quelle: Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt, „Emissionshandelspflichtige Anlagen in Deutschland 2025“ (Stand 02.05.2026), https://www.dehst.de
@@ -43,7 +53,7 @@ Quelle: Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt, „Emissions
 - Koordinaten: EUETS.INFO, J. Abrell (https://www.euets.info, https://github.com/jabrell/eutl_scraper); einzelne Adressen eigene Recherche, Lage über OpenStreetMap/Nominatim (© OpenStreetMap-Mitwirkende)
 - Branchengruppen: Abbildung 5 in „Dekarbonisierung von Prozesswärme – Warum Tiefengeothermie jetzt eine realistische Option darstellt“, Rödl & Partner (2026), in Anlehnung an Ifeu/DLR/ZSW (2010)
 
-Dargestellt sind die 155 Anlagen, deren Standort im Umriss des Molassebeckens liegt (einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch). Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
+Dargestellt sind die 170 Anlagen, deren Standort im Umriss des Molassebeckens liegt: 155 in Bayern (einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch) und 15 in Baden-Württemberg. Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
 
 ### Norddeutschland
 
