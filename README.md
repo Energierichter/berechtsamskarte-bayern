@@ -53,7 +53,7 @@ Quelle: Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt, „Emissions
 - Koordinaten: EUETS.INFO, J. Abrell (https://www.euets.info, https://github.com/jabrell/eutl_scraper); einzelne Adressen eigene Recherche, Lage über OpenStreetMap/Nominatim (© OpenStreetMap-Mitwirkende)
 - Branchengruppen: Abbildung 5 in „Dekarbonisierung von Prozesswärme – Warum Tiefengeothermie jetzt eine realistische Option darstellt“, Rödl & Partner (2026), in Anlehnung an Ifeu/DLR/ZSW (2010)
 
-Dargestellt sind die 170 Anlagen, deren Standort im Umriss des Molassebeckens liegt: 155 in Bayern (einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch) und 15 in Baden-Württemberg. Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
+Dargestellt sind die 170 Anlagen, deren Standort im Umriss des Molassebeckens liegt: 155 in Bayern (einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch) und 15 in Baden-Württemberg. Dazu kommen 5 Randstandorte knapp nördlich der Donau in Ulm und Ehingen (Fernwärme Ulm, Universität Ulm, Sappi Ehingen). Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
 
 ### Norddeutschland
 
