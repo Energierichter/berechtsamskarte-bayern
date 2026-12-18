@@ -2,7 +2,7 @@
 
 **Stand: Bayern November 2026, Norddeutschland (LBEG) 08.12.2026 – nur für private Zwecke: Keine kommerzielle Nutzung gestattet!**
 
-Interaktive Übersicht der bergrechtlichen Erlaubnisse (Aufsuchung, § 7 BBergG) und Bewilligungen (Gewinnung, § 8 BBergG) auf Erdwärme in Bayern sowie im Zuständigkeitsgebiet des LBEG (Niedersachsen, Schleswig-Holstein, Hamburg, Bremen, Nordsee). Die Seite enthält eine Karte, in der sich Erlaubnisse, Bewilligungen, potenzielle Aufsuchungsfelder (Karte 2008), die eingepasste Karte von 2008, das bayerische Molassebecken mit den Isothermen an der Malm-Oberkante und andere Bodenschätze ein- und ausblenden lassen, sowie eine durchsuchbare Liste aller Felder.
+Interaktive Übersicht der bergrechtlichen Erlaubnisse (Aufsuchung, § 7 BBergG) und Bewilligungen (Gewinnung, § 8 BBergG) auf Erdwärme in Bayern sowie im Zuständigkeitsgebiet des LBEG (Niedersachsen, Schleswig-Holstein, Hamburg, Bremen, Nordsee). Die Seite enthält eine Karte, in der sich Erlaubnisse, Bewilligungen, potenzielle Aufsuchungsfelder (Karte 2008), die eingepasste Karte von 2008, das bayerische Molassebecken mit den Isothermen an der Malm-Oberkante, die emissionshandelspflichtigen Anlagen (ETS) im Molassebecken und andere Bodenschätze ein- und ausblenden lassen, sowie eine durchsuchbare Liste aller Felder.
 
 Die Seite besteht aus einer einzigen Datei (`index.html`) mit eingebetteten Daten und wird über GitHub Pages ausgeliefert.
 
@@ -34,6 +34,16 @@ Datenquelle: Bayerischer Geothermieatlas, Bayerisches Staatsministerium für Wir
 - Geothermieatlas (PDF, Februar 2024): https://www.stmwi.bayern.de/fileadmin/user_upload/stmwi/publikationen/pdf/2024-02-19_Bayerischer_Geothermieatlas_akt24.pdf
 
 Umriss des Molassebeckens (Verbreitung des Malm), Nordrand der Faltenmolasse und Alpenrand sind aus Karte 13 ausgelesen. Die Isothermen an der Malm-Oberkante (30 bis 150 °C, 10-°C-Schritte) sind eine eigene Ableitung aus der Tiefenlage der Malm-Oberkante und den Temperaturkarten je Tiefenstufe; keine amtliche Karte.
+
+### ETS-Anlagen
+
+Quelle: Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt, „Emissionshandelspflichtige Anlagen in Deutschland 2025“ (Stand 02.05.2026), https://www.dehst.de
+
+- Standortadressen: EU-Transaktionsprotokoll (EUTL), Auszug des Projekts ETS-Watch (https://github.com/OSUKED/ETS-Watch)
+- Koordinaten: EUETS.INFO, J. Abrell (https://www.euets.info, https://github.com/jabrell/eutl_scraper); einzelne Adressen eigene Recherche, Lage über OpenStreetMap/Nominatim (© OpenStreetMap-Mitwirkende)
+- Branchengruppen: Abbildung 5 in „Dekarbonisierung von Prozesswärme – Warum Tiefengeothermie jetzt eine realistische Option darstellt“, Rödl & Partner (2026), in Anlehnung an Ifeu/DLR/ZSW (2010)
+
+Dargestellt sind die 155 Anlagen, deren Standort im Umriss des Molassebeckens liegt (einschließlich des malmfreien Bereichs am Landshut-Neuöttinger Hoch). Farbe nach Branche des Betreibers, Kreisfläche nach den Emissionen 2025; Anlagen am selben Standort und in derselben Branche sind zusammengefasst.
 
 ### Norddeutschland
 
